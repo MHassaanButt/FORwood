@@ -1,0 +1,17 @@
+Source: https://github.com/JeetuSK0808/for-wood
+Commit: 72a42d77e1ccb41cc5c94966691bd5f708ba6a9a (13 Nov 2026)
+Licence: MIT (LICENSE in this folder, copied unchanged)
+
+Files copied unchanged from src/ of that commit:
+  stem.py          stem axis and radius tracking (RANSAC slab circles, taper model)
+  prep2.py         1 cm height resolved features (crown axis refinement, radial and sector histograms)
+  whorl_cnn.py     dilated 1D CNN on the per height features (heat regression, BCE on a Gaussian target)
+  stem_diam.py     stem profile: fitted diameter plus a gradient boosted correction
+  eval_stem.py     stem evaluation helpers (height grid, non increasing isotonic fit)
+  eval_stem_var.py height only taper model features
+  stem_final.py    the per source blend of the corrected profile with the height only model (reference)
+
+Not copied: README.md, the run scripts, preds/ and the other analysis and tuning scripts. They hold the
+original tuned settings and outputs, which this project does not use. Only code defaults are used; every
+setting that the author tuned (thresholds, spacing, blend weights, ensembles) is tuned again inside our
+own folds by pcw.ensemble. The wrapper is src/pcw/ensemble.py.

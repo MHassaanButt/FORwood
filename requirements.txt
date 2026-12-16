@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+scikit-learn
+lightgbm
+laspy[lazrs]
+matplotlib
+pyyaml
+tqdm
+torch

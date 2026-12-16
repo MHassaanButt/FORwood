@@ -1,0 +1,9 @@
+rebuilt zip sha256 d7f851aae4290e80a9f0ee588bc031a51b05b81e453d187a6b257f240bf04d9e
+entry   zip sha256 f610cad13b5f3dd1cb739f756a516b1a53f1dc5dd326e41280bb38bcfc4debc9
+zip identical: False; both csv files identical: False
+branch_references.csv: rows 3374 (entry 3183), identical rows 1, sha256 572fe0f0466d63e7 (entry a1839da002d35c70)
+  trees whose whorls differ: 64 ['107', '110', '111', '112', '113', '116', '118', '120', '122', '127']; largest height change where the count is equal 3.8513 m
+  whorl F1 of the rebuilt rows against the entry rows (5 cm): FI 0.9377, NO 0.8645, SE 0.9280
+stem_references.csv: rows 15179 (entry 15179), identical rows 15179, sha256 a4615dd568856778 (entry a4615dd568856778)
+  heights only in the rebuilt file 0, only in the entry 0; rows with another D 0, largest change 0.00000 m
+RESULT: DIFFERENT

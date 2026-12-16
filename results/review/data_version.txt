@@ -1,0 +1,13 @@
+data version a6d638846af2
+folder dataset
+label file checksums (sha256)
+  stem_references.csv 7736748d16940ea26afe97c8be14ce6db69a4a4d36459f39fc2f8cba1d49e349
+  branch_references.csv 557d08eec0213e562e4eef4790f58e4f6fbb28ae58ebff50fddfee5c8ceabeee
+cloud list checksum (names and sizes) 3cb8ad25089a4c4bfb9c287a85de9c22f4c3ac2e979e2a61ba3691fab3683edf
+clouds: train 189, test 64
+  test FI: 45
+  test NO: 7
+  test SE: 12
+  train FI: 131
+  train NO: 33
+  train SE: 25

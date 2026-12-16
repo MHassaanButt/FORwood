@@ -1,0 +1,11 @@
+run_id: baseline_trivial
+stage: 1
+model: trivial
+data_root: dataset
+seeds: [0, 1, 2]
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+notes: stem is median D over tree height by relative height, whorls evenly spaced

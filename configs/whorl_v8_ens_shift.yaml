@@ -1,0 +1,14 @@
+run_id: whorl_v8_ens_shift
+data_root: dataset
+stage: 13
+seeds: [0, 1, 2]
+split: standard
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+model: whorl
+whorl: {use_height: false, train_range: labelled, no_model: pooled, refine: score, tune_tols: [0.025, 0.05, 0.1], span: true, tune_scope: official, span_mode: lower, cnn: [{seeds: [0, 1, 2, 3, 4, 5], pred_cache: true, tta: shift}, {seeds: [0, 1, 2], img: true, pred_cache: true, tta: shift}], cnn_sources: [FI], decode: {"NO": smart_comb}, loc: {sources: [FI], train_sources: [FI, SE], tree_shift: [SE]}}
+keep_oof: false
+notes: score ensemble of lgb, the u-net (seeds 0 to 5) and the image net (seeds 0 to 2), weights per source on the simplex in steps of 0.25, axis shifted views for both groups

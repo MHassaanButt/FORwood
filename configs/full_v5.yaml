@@ -1,0 +1,14 @@
+run_id: full_v5
+data_root: dataset
+stage: 9
+seeds: [0, 1, 2]
+split: standard
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+model: full
+stem: {stage: gtc, correction: ratio, hidden: shape, hidden_cfg: {shape_from: "no", d13: ridge, alpha: 10.0}, guard: true, clip: minmax, guard_sources: [SE]}
+whorl: {use_height: false, train_range: labelled, no_model: pooled, refine: score, tune_tols: [0.025, 0.05, 0.1], span: true, tune_scope: official, span_mode: lower, cnn: {}, cnn_sources: [FI], decode: {"NO": smart_comb}}
+notes: stem_v6 with whorl_v5 (u-net for FI, blind comb for NO), for the submission

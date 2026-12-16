@@ -1,0 +1,13 @@
+run_id: whorl_v1_refine_score
+data_root: dataset
+stage: 3
+model: whorl
+seeds: [0, 1, 2]
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+whorl: {use_height: false, train_range: labelled, tune_scope: in_range, no_model: pooled, refine: score}
+notes: sub centimetre position from a parabola through the model score
+keep_oof: true

@@ -1,0 +1,14 @@
+run_id: whorl_v8w_se
+data_root: dataset
+stage: 13
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+split: se_within
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+model: whorl
+whorl: {use_height: false, train_range: labelled, no_model: pooled, refine: score, tune_tols: [0.025, 0.05, 0.1], span: true, tune_scope: official, span_mode: lower, cnn: {seeds: [0], train_sources: [FI, SE], pred_cache: true}, cnn_sources: [SE], decode: {"NO": smart_comb}, loc: {sources: [FI], train_sources: [FI, SE], tree_shift: [SE]}}
+keep_oof: false
+notes: whorl_v7w_cpu with a u-net trained on FI and SE allowed for SE (seed 0)

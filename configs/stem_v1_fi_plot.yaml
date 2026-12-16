@@ -1,0 +1,12 @@
+run_id: stem_v1_fi_plot
+data_root: dataset
+stage: 2
+model: stem
+seeds: [0, 1, 2]
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+fi_group: hundreds
+stem: {stage: gtc, correction: ratio, hidden: lgbm}
+notes: same model, FI grouped by hundreds digit of the id (sensitivity check)

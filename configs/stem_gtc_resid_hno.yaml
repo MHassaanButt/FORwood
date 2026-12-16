@@ -1,0 +1,12 @@
+run_id: stem_gtc_resid_hno
+data_root: dataset
+stage: 2
+model: stem
+seeds: [0, 1, 2]
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+stem: {stage: gtc, correction: resid, hidden: lgbm}
+notes: residual correction plus a small lightgbm for hidden NO stems

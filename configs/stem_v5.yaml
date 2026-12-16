@@ -1,0 +1,14 @@
+run_id: stem_v5
+data_root: dataset
+stage: 8
+seeds: [0, 1, 2]
+split: standard
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+model: stem
+stem: {stage: gtc, correction: ratio, hidden: lgbm, guard: true, clip: minmax, guard_sources: [SE]}
+keep_oof: true
+notes: stem_v4 settings on v2 labels, profiles carried 0.5 m above the tree top

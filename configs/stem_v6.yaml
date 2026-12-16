@@ -1,0 +1,14 @@
+run_id: stem_v6
+data_root: dataset
+stage: 9
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+split: standard
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+model: stem
+stem: {stage: gtc, correction: ratio, hidden: shape, hidden_cfg: {shape_from: "no", d13: ridge, alpha: 10.0}, guard: true, clip: minmax, guard_sources: [SE]}
+keep_oof: true
+notes: stem_v5 with the NO stem as a NO taper shape times D at 1.3 m from a ridge on height and crown widths

@@ -1,0 +1,13 @@
+run_id: stem_v3_none_loso
+data_root: dataset
+stage: 4
+model: stem
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+seeds: [0]
+split: se_loso
+stem: {stage: gtc, correction: ratio, hidden: lgbm, guard: true, clip: none}
+notes: stem_v3_none with one SE site held out at a time

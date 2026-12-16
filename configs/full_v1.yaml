@@ -1,0 +1,13 @@
+run_id: full_v1
+data_root: dataset
+stage: 3
+model: full
+seeds: [0, 1, 2]
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+stem: {stage: gtc, correction: ratio, hidden: lgbm}
+whorl: {use_height: false, train_range: labelled, tune_scope: in_range, no_model: pooled, refine: score}
+notes: stem_v1 stem model with the whorl_v1_refine_score whorl model, for the submission

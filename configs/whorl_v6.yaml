@@ -1,0 +1,14 @@
+run_id: whorl_v6
+data_root: dataset
+stage: 10
+seeds: [0, 1, 2]
+split: standard
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+model: whorl
+whorl: {use_height: false, train_range: labelled, no_model: pooled, refine: score, tune_tols: [0.025, 0.05, 0.1], span: true, tune_scope: official, span_mode: lower, cnn: {seeds: [0, 1, 2]}, cnn_sources: [FI], decode: {"NO": smart_comb}, loc: {sources: [FI, SE], train_sources: [FI, SE]}}
+keep_oof: true
+notes: mean of u-net seeds 0, 1 and 2 for FI, learned peak localisation for FI and SE, blind comb for NO

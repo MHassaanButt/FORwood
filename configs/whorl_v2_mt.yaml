@@ -1,0 +1,13 @@
+run_id: whorl_v2_mt
+data_root: dataset
+stage: 4
+model: whorl
+n_folds: 5
+tolerance: 0.05
+extra_tolerances: [0.025, 0.1]
+fi_group: tree
+test_mix: {"FI": 45, "NO": 7, "SE": 12}
+seeds: [0, 1, 2]
+split: standard
+whorl: {use_height: false, train_range: labelled, tune_scope: in_range, no_model: pooled, refine: score, tune_tols: [0.025, 0.05, 0.1]}
+notes: thresholds tuned on the mean F1 at 0.025, 0.05 and 0.1 m

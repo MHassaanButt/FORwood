@@ -1,0 +1,53 @@
+# data and heavy artifacts stay out of git
+dataset/
+dataset_v0/
+data/
+cache/
+interim/
+*.laz
+*.las
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.zip
+!results/uploads/ens2.zip
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# local settings
+.env
+.env.local
+logs/
+wandb/
+.DS_Store
+
+# run log lock and temporary file
+results/log.lock
+results/log.tmp
+
+# run outputs stay out of git; only the entry zip is tracked, in results/uploads
+results/oof/
+results/submissions/
+results/runs/
+results/audit/
+results/journal.txt
+results/log.csv
+
+# rebuild of the entry: row parts and the rebuilt zip stay local
+results/review/parts/
+# outputs of a reviewer's run (our own runs are kept under named copies)
+results/review/ens2_rebuilt.zip
+results/review/compare.txt
+results/review/steps.csv
+results/review/environment.txt

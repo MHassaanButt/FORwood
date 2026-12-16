@@ -1,0 +1,17 @@
+python 3.10.18 (CPython)
+system Linux 5.14.0-687.53.1.el9_8.x86_64 x86_64
+zlib 1.2.13 (deflate of the zip members)
+cpu AMD EPYC 9684X 96-Core Processor, 2 cores available
+numpy 2.2.6
+scipy 1.15.3
+pandas 2.3.3
+scikit-learn 1.7.2
+lightgbm 4.7.0
+torch 2.14.1
+laspy 2.7.0
+lazrs 0.8.2
+pyyaml 6.0.3
+tqdm 4.70.1
+matplotlib 3.10.9
+cuda (torch build) 13.0, cudnn 92400, device none
+determinism cublas :4096:8, cuda 13.0, device cpu, pythonhashseed 0, seed 0, strict True, threads 2, torch 2.14.1+cu130

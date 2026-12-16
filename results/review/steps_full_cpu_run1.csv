@@ -1,0 +1,19 @@
+step,kind,seconds,finished
+version,cpu_small,0.1,2026-12-16 00:34:04
+stem_data,cpu_small,55.3,2026-12-16 00:35:07
+whorl_data,cpu_small,20.7,2026-12-16 00:35:36
+seq_data,cpu_small,19.0,2026-12-16 00:36:02
+view_data,cpu_small,134.1,2026-12-16 00:38:24
+insert_data,cpu_small,39.4,2026-12-16 00:39:12
+inner_data,cpu_small,45.4,2026-12-16 00:40:05
+tooth_data,cpu_small,6.0,2026-12-16 00:40:19
+member_features,cpu_small,290.7,2026-12-16 00:45:17
+nets_s1,gpu,4013.0,2026-12-16 02:11:47
+nets_s0,gpu,4059.4,2026-12-16 02:12:39
+member_nets,gpu,4213.4,2026-12-16 02:15:13
+nets_s2,gpu,4353.8,2026-12-16 02:17:24
+no_scores,cpu,244.9,2026-12-16 02:21:38
+whorls_fise,cpu,54.1,2026-12-16 02:22:40
+whorls_no,cpu,9.9,2026-12-16 02:22:59
+stem,cpu,103.6,2026-12-16 02:24:50
+zip,cpu_small,0.4,2026-12-16 02:24:59
